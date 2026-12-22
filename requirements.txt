@@ -1,5 +1,5 @@
 Flask
-Flask-Cors
-PyPDF2
-psycopg2-binary
 gunicorn
+python-dotenv
+psycopg2-binary
+PyPDF2
